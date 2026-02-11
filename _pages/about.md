@@ -19,12 +19,12 @@ Publications
 <!-- 1. **LLM-powered Random GUI Testing for Mobile Apps**<br />
 **Mengqian Xu**, Yiheng Xiong, Le Chang, Ting Su, Chengcheng Wan, Weikai Miao. (*ICSE 2026 under review*) -->
 
-1. **Enhancing Random Testing for Mobile Apps via LLM-powered UI Tarpit Escaping**<br />
-**Mengqian Xu**, Yiheng Xiong, Le Chang, Ting Su, Chengcheng Wan, Weikai Miao. *(ISSTA 2026 under review)*
-2. **RepoSim: Evaluating Prompt Strategies for Code Completion via User Behavior Simulation**<br />
+<!-- 1. **Enhancing Random Testing for Mobile Apps via LLM-powered UI Tarpit Escaping**<br />
+**Mengqian Xu**, Yiheng Xiong, Le Chang, Ting Su, Chengcheng Wan, Weikai Miao. *(ISSTA 2026 under review)* -->
+1. **RepoSim: Evaluating Prompt Strategies for Code Completion via User Behavior Simulation**<br />
 Chao Peng, Qinyun Wu, Jiangchao Liu, Jierui Liu, Bo Jiang, **Mengqian Xu**, Yinghao Wang, Xia Liu,
 Ping Yang. *(ASE 2024 NIER)*[[paper](https://dl.acm.org/doi/pdf/10.1145/3691620.3695299)]
-3. **An Empirical Study of Functional Bugs in Android Apps**<br />
+2. **An Empirical Study of Functional Bugs in Android Apps**<br />
 Yiheng Xiong, **Mengqian Xu**, Ting Su, Jingling Sun, He Wen, Jue Wang, Geguang Pu, Jifeng He,
 Zhendong Su. *(ISSTA 2023, <span style="color:red">won Distinguished Paper Award</span>)* [[Paper](https://xyiheng.github.io/files/ISSTA_2023.pdf)] [[Artifact](https://github.com/Android-Functional-bugs-study/home)]
 <!-- 3. **An Empirical Study of Functional Bugs in Android Apps**<br />
